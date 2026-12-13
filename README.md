@@ -186,7 +186,7 @@ tokenspeed serve Qwen/Qwen3.8-27B --port 8000 --tensor-parallel-size 4 --max-mod
 
 An OpenAI-compatible API will be available at `http://localhost:8000/v1`.
 
-Also see TokenSpeed Recipes on [serving Qwen3.8-27B](https://lightseek.org/tokenspeed/recipes/models#qwen3-8-27b).
+Also see TokenSpeed Recipes on [serving Qwen3.8-27B](https://lightseek.org/tokenspeed/recipes/qwen3-8#qwen3-8-27b).
 
 ### Finetuning
 
